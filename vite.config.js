@@ -4,5 +4,5 @@ export default defineConfig({
     define: {
     global: "window",
   },
-  base: "./", 
+  base: "/images-gallery-pixabay/", 
 });
